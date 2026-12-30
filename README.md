@@ -1,41 +1,47 @@
-# Agustín Paul
+<img src="assets/header.svg" width="100%" alt="Agustín Paul, Full Stack Software Engineer, 3,500+ users in production">
 
-Full Stack Software Engineer from Bahía Blanca, Argentina, and final-year Computer Science student at Universidad Nacional del Sur (GPA 9.61/10).
+I design, build and run web products from the first meeting to production. I'm based in Bahía Blanca, Argentina, and finishing a Computer Science degree at Universidad Nacional del Sur (GPA 9.61/10).
 
-I build web products end to end: requirements, architecture, development, deployment and maintenance.
+**[Portfolio](https://paul-agustin-portfolio.vercel.app/)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/agustinpaul)** &nbsp;&nbsp; **[ModoChanga](https://modochanga.com)**
 
-## What I work on
+## Websites I built
 
-**[ModoChanga](https://modochanga.com)**: a platform to post and find short-term jobs in Argentina, with more than 3,500 registered users. I am the sole developer.
+### bonus.life
 
-- Installable web app with real-time updates and push notifications, in TypeScript, React, Node.js, PostgreSQL and Socket.IO.
-- Self-managed server with Docker, no exposed ports, traffic through Cloudflare Tunnel, encrypted backups and monitoring.
-- Continuous deployment with GitHub Actions, backed by unit, integration, end-to-end, mutation and concurrency tests.
+<img src="assets/bonuslife.webp" width="100%" alt="Online store for sports supplements: each jar opens as the page scrolls">
 
-**Management systems and online stores** for retail businesses: inventory, point of sale, cash register, customer accounts and an integrated store, with Next.js, Drizzle ORM and PostgreSQL.
+Online store and management system for a supplement shop. The jars open, change color and hand over to the next product as you scroll. Next.js, React, TypeScript, PostgreSQL.
 
-**AI agents in the development process**: I design the environment they work in, with shared instructions, reusable skills, reviewer subagents, hooks and MCP servers.
+### Prestigio, the barbershop
 
-The code of my commercial projects is private. What you can read here is mostly university and personal work.
+<img src="assets/barberia.webp" width="100%" alt="Barbershop website: 3D barber tools float in and gather around a chair">
 
-## Public projects
+Redesign concept for the barbershop's website. The tools of the trade float in and gather around a chair that turns as you scroll, all in real-time 3D. Three.js, GSAP, Matter.js, Lenis.
 
-| Project | What it is | Built with |
-|---|---|---|
-| [MiniJava compiler](https://github.com/agustinpaul0/Proyecto-CEI) | Compiler built in stages: lexer, parser and semantic analysis so far | Java, Maven |
-| [FIA management system](https://github.com/agustinpaul0/fia-project) | Calendar, teams, drivers, scoring and penalties for F1 and its feeder series. Team project | TypeScript, React, Hono, PostgreSQL |
-| [M2 Blocks](https://github.com/agustinpaul0/M2-Blocks) | Merge puzzle game with its logic written in Prolog. Team project | React, Prolog |
-| [Super Mario Bros](https://github.com/agustinpaul0/SuperMarioBros) | The classic game in plain Java, plus a DOOM-inspired mode. Team project | Java |
-| [StreamFlix](https://github.com/agustinpaul0/StreamFlix) | Movie and series explorer on top of the TMDB API | React, TypeScript, TanStack Query |
+<table>
+<tr>
+<td width="50%"><a href="https://prestigiobb.com"><img src="assets/prestigio.webp" width="100%" alt="Prestigio perfume store"></a></td>
+<td width="50%"><a href="https://modochanga.com"><img src="assets/modochanga.webp" width="100%" alt="Three ModoChanga screens on a phone"></a></td>
+</tr>
+<tr>
+<td valign="top"><b><a href="https://prestigiobb.com">Prestigio, the perfume store</a></b><br>Catalog with retail and wholesale prices, connected to the stock and sales system behind it. Next.js, PostgreSQL.</td>
+<td valign="top"><b><a href="https://modochanga.com">ModoChanga</a></b><br>Short-term jobs platform with 3,500+ registered users. I'm its sole developer, from the interface to the server. React, Node.js, Socket.IO.</td>
+</tr>
+</table>
 
 ## Stack
 
-- **Languages:** TypeScript, JavaScript, Java, Python, SQL
-- **Web:** React, Next.js, Node.js, Express, Tailwind CSS, Socket.IO
-- **Data:** PostgreSQL, Drizzle ORM, Supabase
-- **Infrastructure:** Docker, Linux, nginx, Cloudflare, GitHub Actions, Vercel
-- **Testing:** Vitest, Playwright, Stryker
+```ts
+const agustin = {
+  interfaces: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+  motion:     ["GSAP", "Three.js", "Framer Motion"],
+  backend:    ["Node.js", "Express", "PostgreSQL", "Drizzle ORM", "Socket.IO"],
+  production: ["Docker", "Linux", "Cloudflare", "GitHub Actions", "Vercel"],
+  testing:    ["Vitest", "Playwright", "Stryker"],
+  alsoWrites: ["Java", "Python", "SQL"],
+};
+```
 
-## Contact
+I also design the environment my AI agents work in: shared instructions, reusable skills, reviewer subagents, hooks and MCP servers.
 
-[LinkedIn](https://www.linkedin.com/in/agustinpaul) or my [portfolio](https://paul-agustin-portfolio.vercel.app/)
+The code of my client work is private. The pinned repositories below are university and personal projects, including [a compiler](https://github.com/agustinpaul0/Proyecto-CEI) and [a management system for the FIA](https://github.com/agustinpaul0/fia-project).
