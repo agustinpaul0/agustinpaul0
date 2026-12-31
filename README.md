@@ -2,7 +2,7 @@
 
 I design, build and run web products from the first meeting to production. I'm based in Bahía Blanca, Argentina, and finishing a Computer Science degree at Universidad Nacional del Sur (GPA 9.61/10).
 
-**[Portfolio](https://paul-agustin-portfolio.vercel.app/)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/agustinpaul)**
+**[Portfolio](https://agustinpaul.dev)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/agustinpaul)**
 
 ## Selected work
 
